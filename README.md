@@ -1,36 +1,127 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# KickStore
+### Demo de E-commerce de Tenis Deportivos | Next.js + Tailwind CSS
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-First, run the development server:
+**KickStore** es una tienda virtual de zapatillas deportivas, desarrollada como proyecto educativo y demo técnica. La aplicación presenta un catálogo visual de productos con diseño responsivo y componentes modernos.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## Contexto del Proyecto
+
+Este proyecto nace como parte de una **actividad académica de nivel preparatoria**.
+
+---
+
+## Roadmap de Desarrollo
+
+### Próximas Versiones
+
+| Versión | Características | Estado |
+|---------|-----------------|--------|
+| **v2.0** | Migración a inglés (código y documentación) | ⏳ Pendiente |
+| **v2.1** | Integración de base de datos (productos) | ⏳ Pendiente |
+| **v2.2** | Sistema de autenticación (login/registro) | ⏳ Pendiente |
+| **v3.0** | Carrito persistente y checkout simulado | ⏳ Pendiente |
+| **v3.1** | Páginas dinámicas de producto | ⏳ Pendiente |
+| **v4.0** | Estado global y mejoras de UX/UI | ⏳ Pendiente |
+
+---
+
+## Tecnologías Implementadas
+
+- **Next.js** (App Router)
+- **TypeScript**
+- **Tailwind CSS** 
+
+---
+
+## Estructura del Proyecto
+
+```
+kickstore/
+├── app/                    # App Router de Next.js
+│   ├── page.tsx            # Página principal (catálogo)
+│   ├── layout.tsx          # Layout raíz
+│   └── globals.css         # Estilos globales
+├── components/
+│   ├── layout/             # Componentes estructurales
+│   │   ├── Header.tsx
+│   │   └── Footer.tsx
+│   └── ui/                 # Componentes reutilizables
+│       └── ProductCard.tsx
+├── public/                 # Archivos estáticos
+└── styles/                 # Configuración de estilos
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🚀 Instalación y Uso
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Prerrequisitos
+- Node.js
+- npm / yarn / pnpm / bun
 
-## Learn More
+### Instalación
 
-To learn more about Next.js, take a look at the following resources:
+1. **Clonar el repositorio**
+   ```bash
+   git clone https://github.com/gamdev4/kickstore.git
+   cd kickstore
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. **Instalar dependencias**
+   ```bash
+   npm install
+   # o
+   yarn install
+   # o
+   pnpm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. **Iniciar servidor de desarrollo**
+   ```bash
+   npm run dev
+   # o
+   yarn dev
+   # o
+   pnpm dev
+   ```
 
-## Deploy on Vercel
+4. **Abrir la aplicación**
+   ```
+   http://localhost:3000
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Vistas Principales
+- 🏠 **Página de inicio**: Catálogo de productos con grid responsivo}
+- 📱 **Vista móvil**: Diseño adaptativo para todos los dispositivos
+
+---
+
+## 📄 Licencia
+
+Distribuido bajo **MIT License**. Ver `LICENSE` para más información.
+
+Este proyecto puede ser utilizado como base para desarrollos personales o académicos, siempre manteniendo la atribución correspondiente.
+
+---
+
+## 👨‍💻 Autor
+
+**Jonatan Perez**
+- Proyecto académico y personal
+
+---
+
+### ⭐ ¡Gracias por visitar!
+Si este proyecto te fue útil, considera darle una estrella en GitHub.
+
+---
+
+**Nota**: Este README será actualizado conforme avance el desarrollo del proyecto.
